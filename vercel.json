@@ -1,22 +1,16 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "redirects": [],
-  "rewrites": [
+  "redirects": [
     {
-      "source": "/:path*",
-      "destination": "/index.html"
+      "source": "/contact",
+      "destination": "/contact.html",
+      "permanent": true
     }
   ],
-  "outputDirectory": "prelaunch",
-  "headers": [
+  "rewrites": [
     {
-      "source": "/(.*)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "no-store, max-age=0"
-        }
-      ]
+      "source": "/api/contact",
+      "destination": "https://membersaccess.hilex.co.uk/api/public-contact"
     }
   ]
 }
