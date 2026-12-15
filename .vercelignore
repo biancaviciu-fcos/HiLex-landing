@@ -1,0 +1,8 @@
+.env*
+.git
+.vercel
+deployment
+prelaunch
+README.md
+scripts
+hilex-supabase-reset-password-email.html

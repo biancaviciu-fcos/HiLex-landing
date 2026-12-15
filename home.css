@@ -97,3 +97,8 @@ section[id] { scroll-margin-top: 100px; }
  html { scroll-behavior: auto; }
  *, *::before, *::after { transition: none !important; }
 }
+
+.price-card .price { margin-bottom: 8px; }
+.price-card .price span { white-space: nowrap; }
+.billing-note { margin-bottom: 18px; font-size: 15px; line-height: 1.5; color: var(--navy); }
+.billing-note strong { display: block; font-size: 19px; font-weight: 750; color: var(--pink); }
