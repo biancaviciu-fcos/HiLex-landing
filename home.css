@@ -102,3 +102,11 @@ section[id] { scroll-margin-top: 100px; }
 .price-card .price span { white-space: nowrap; }
 .billing-note { margin-bottom: 18px; font-size: 15px; line-height: 1.5; color: var(--navy); }
 .billing-note strong { display: block; font-size: 19px; font-weight: 750; color: var(--pink); }
+
+.member-note a, .faq-item p a {
+  color: var(--navy);
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+.member-note a:hover, .faq-item p a:hover { color: var(--pink); }
